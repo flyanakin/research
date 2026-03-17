@@ -1,0 +1,12 @@
+# Ignore PyCharm project files
+.idea/
+
+__pycache__/
+
+# Ignore virtual environment
+.venv/
+.env
+*.iml
+
+vip_data/
+vipdata_*
